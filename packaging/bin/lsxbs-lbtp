@@ -1,0 +1,7 @@
+#!/usr/bin/python3 -I
+# SPDX-License-Identifier: GPL-2.0-only
+# LSX-BS launcher - lsxbs.lbtp.server
+import sys
+sys.path.insert(0, "/usr/lib/lsxbs/python")
+import runpy
+runpy.run_module("lsxbs.lbtp.server", run_name="__main__", alter_sys=True)

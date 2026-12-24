@@ -1,0 +1,7 @@
+d /run/lsxbs 0750 root lsxbs -
+d /var/lib/lsxbs 0750 lsxbs lsxbs -
+d /var/log/lsxbs 0750 lsxbs lsxbs -
+d /etc/lsxbs 0750 lsxbs lsxbs -
+d /etc/lsxbs/tls 0750 lsxbs lsxbs -
+d /lsxbs 0755 root root -
+d /lsxbs/datastores 0755 root root -

@@ -1,0 +1,15 @@
+[Unit]
+Description=LSX-BS Core host initialisation
+DefaultDependencies=yes
+After=local-fs.target NetworkManager-wait-online.service systemd-modules-load.service
+Wants=NetworkManager-wait-online.service
+Before=lsxbs-agent.service lsxbs-api.service lsxbs-dcui.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/libexec/lsxbs/lsxbs-init
+TimeoutStartSec=300
+
+[Install]
+WantedBy=multi-user.target

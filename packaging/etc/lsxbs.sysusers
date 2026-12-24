@@ -1,0 +1,3 @@
+# LSX-BS unprivileged service account
+u lsxbs - "LSX-BS management service" /var/lib/lsxbs /sbin/nologin
+m lsxbs systemd-journal
